@@ -1,0 +1,642 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\DewiMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\team\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\team\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\filehelpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\filehelpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\teamviewmodels\\teamcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\teamviewmodels\\teamcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\teamviewmodels\\teamgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\teamviewmodels\\teamgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\teamviewmodels\\teamupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\teamviewmodels\\teamupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\positionviewmodels\\positionupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\positionviewmodels\\positionupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\positionviewmodels\\positioncreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\positionviewmodels\\positioncreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\positionviewmodels\\positiongetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\positionviewmodels\\positiongetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|c:\\users\\user\\source\\repos\\dewimvc\\dewimvc\\migrations\\20260115213614_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A49BF19-1F88-46F4-9762-9C504A3DFBB9}|DewiMVC\\DewiMVC.csproj|solutionrelative:dewimvc\\migrations\\20260115213614_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Update.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Team\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Update.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Team\\Update.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T08:13:35.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DewiMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T07:33:12.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T06:51:06.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:27:27.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAADwv3AAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:10:33.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExtensionMethods.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\FileHelpers\\ExtensionMethods.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\FileHelpers\\ExtensionMethods.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\FileHelpers\\ExtensionMethods.cs",
+              "RelativeToolTip": "DewiMVC\\FileHelpers\\ExtensionMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:27:36.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PositionController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T21:07:35.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DewiMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwFQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T18:57:30.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DewiMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIgCAAAAAAAAAAAAAD0DAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T18:59:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TeamCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamCreateVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\TeamViewModels\\TeamCreateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamCreateVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\TeamViewModels\\TeamCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:07:12.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "DewiMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:30:56.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T06:50:39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:27:06.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TeamGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamGetVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\TeamViewModels\\TeamGetVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamGetVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\TeamViewModels\\TeamGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:02:20.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TeamUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamUpdateVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\TeamViewModels\\TeamUpdateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\TeamViewModels\\TeamUpdateVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\TeamViewModels\\TeamUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:08:46.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:01:52.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAPMCAAAAAAAAAAAswBMDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:02:02.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Models\\Team.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Team.cs",
+              "RelativeToolTip": "DewiMVC\\Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:54:54.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:27:51.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:57:00.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Position.cs",
+              "RelativeToolTip": "DewiMVC\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:57:19.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T21:00:55.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PositionUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionUpdateVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\PositionViewModels\\PositionUpdateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionUpdateVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\PositionViewModels\\PositionUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:56:02.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PositionCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionCreateVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\PositionViewModels\\PositionCreateVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionCreateVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\PositionViewModels\\PositionCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:55:22.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PositionGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionGetVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\PositionViewModels\\PositionGetVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\PositionViewModels\\PositionGetVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\PositionViewModels\\PositionGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:54:58.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "DewiMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\appsettings.json",
+              "RelativeToolTip": "DewiMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-15T21:31:13.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260115213614_Init.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Migrations\\20260115213614_Init.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Migrations\\20260115213614_Init.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Migrations\\20260115213614_Init.cs",
+              "RelativeToolTip": "DewiMVC\\Migrations\\20260115213614_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T21:36:14.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:01:37.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DewiMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADEBAAAAAAAAAAAswF0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T21:01:27.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "DewiMVC\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:24:01.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "DewiMVC\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "DewiMVC\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-15T21:00:00.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "DewiMVC\\Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:58:34.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Program.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Program.cs",
+              "RelativeToolTip": "DewiMVC\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:53:34.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "DewiMVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:44:54.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "DewiMVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "DewiMVC\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:44:35.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "DewiMVC\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:34:29.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "DewiMVC\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DewiMVC\\DewiMVC\\Models\\AppUser.cs",
+              "RelativeToolTip": "DewiMVC\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:26:34.461Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

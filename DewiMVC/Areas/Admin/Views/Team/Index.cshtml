@@ -1,0 +1,60 @@
+﻿@using DewiMVC.Models
+@using DewiMVC.ViewModels.TeamViewModels
+@model List<TeamGetVM>
+
+<div class="d-flex flex-column m-4 w-100">
+    <div class="mb-3">
+        <a asp-action="Create" class="btn btn-success">
+            <i class="bi bi-plus-circle"></i> Create New Team Member
+        </a>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Image</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Position</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var team in Model)
+                {
+                    <tr>
+                        <th scope="row">@team.Id</th>
+                        <td>
+                            <img src="~/assets/img/@team.ImageUrl"
+                                 alt="@team.FullName"
+                                 style="width: 50px; height: 50px; object-fit: cover; border-radius: 5px;" />
+                        </td>
+                        <td>@team.FullName</td>
+                        <td>@team.PositionName</td>
+                        <td class="d-flex gap-2">
+                            <a asp-action="Update"
+                               asp-route-id="@team.Id"
+                               class="btn btn-sm btn-primary">
+                                Update
+                            </a>
+                            <a asp-action="Delete"
+                               asp-route-id="@team.Id"
+                               class="btn btn-sm btn-danger"
+                               onclick="return confirm('Are you sure you want to delete @team.FullName?')">
+                                Delete
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="alert alert-info">
+            No team members found. <a asp-action="Create">Add your first team member</a>
+        </div>
+    }
+</div>

@@ -1,0 +1,29 @@
+﻿@using DewiMVC.ViewModels.TeamViewModels
+@model TeamUpdateVM
+<div class="d-flex flex-column m-4 w-100">
+    <form method="post" enctype="multipart/form-data" asp-action="Update" asp-controller="Team" asp-area="Admin">
+        <div class="form-group">
+            <label asp-for="FullName">Name</label>
+            <input asp-for="FullName" class="form-control">
+            <span asp-validation-for="FullName" class="form-text text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="ImageUrl">ImageUrl</label>
+            <input asp-for="ImageUrl" class="form-control">
+            <span asp-validation-for="ImageUrl" class="form-text text-danger"></span>
+        </div>
+
+        <select asp-for="PositionId">
+            @foreach (var position in ViewBag.Positions)
+            {
+                <option value="@position.Id">@position.Name</option>
+            }
+        </select>
+
+        <div class="d-flex gap-2">
+            <a asp-action="Index" class="btn btn-danger">Cancel</a>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </form>
+</div>
+
